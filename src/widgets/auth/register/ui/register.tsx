@@ -6,7 +6,7 @@ interface IRegisterFormProps {
 
 const RegisterForm = ({ data }: IRegisterFormProps) => {
   return (
-    <form>
+    <form className="flex flex-col mx-auto ">
       <label>
         <p>Email</p>
         <input defaultValue={data.email} type="text" />
