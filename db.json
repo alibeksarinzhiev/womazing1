@@ -1,0 +1,88 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Футболка USA",
+      "priceCurrent": 129,
+      "priceOld": 229,
+      "image": "/images/product-usa-tshirt.png"
+    },
+    {
+      "id": "2",
+      "name": "Купальник Glow",
+      "priceCurrent": 129,
+      "priceOld": null,
+      "image": "/images/product-glow-swimsuit.png"
+    },
+    {
+      "id": "3",
+      "name": "Свитшот Sweet Shot",
+      "priceCurrent": 129,
+      "priceOld": null,
+      "image": "/images/product-sweet-shot.png"
+    },
+    {
+      "id": "4",
+      "name": "Футболка USA",
+      "priceCurrent": 129,
+      "priceOld": 229,
+      "image": "/images/product-usa-tshirt.png"
+    },
+    {
+      "id": "5",
+      "name": "Купальник Glow",
+      "priceCurrent": 129,
+      "priceOld": null,
+      "image": "/images/product-glow-swimsuit.png"
+    },
+    {
+      "id": "6",
+      "name": "Свитшот Sweet Shot",
+      "priceCurrent": 129,
+      "priceOld": null,
+      "image": "/images/product-sweet-shot.png"
+    },
+    {
+      "id": "7",
+      "name": "Футболка USA",
+      "priceCurrent": 129,
+      "priceOld": 229,
+      "image": "/images/product-usa-tshirt.png"
+    },
+    {
+      "id": "8",
+      "name": "Купальник Glow",
+      "priceCurrent": 129,
+      "priceOld": null,
+      "image": "/images/product-glow-swimsuit.png"
+    },
+    {
+      "id": "9",
+      "name": "Свитшот Sweet Shot",
+      "priceCurrent": 129,
+      "priceOld": null,
+      "image": "/images/product-sweet-shot.png"
+    },
+    {
+      "id": "10",
+      "name": "Футболка USA",
+      "priceCurrent": 129,
+      "priceOld": 229,
+      "image": "/images/product-usa-tshirt.png"
+    },
+    {
+      "id": "11",
+      "name": "Купальник Glow",
+      "priceCurrent": 129,
+      "priceOld": null,
+      "image": "/images/product-glow-swimsuit.png"
+    },
+    {
+      "id": "12",
+      "name": "Свитшот Sweet Shot",
+      "priceCurrent": 129,
+      "priceOld": null,
+      "image": "/images/product-sweet-shot.png"
+    }
+  ]
+}
